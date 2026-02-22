@@ -7,6 +7,13 @@ export default function ArticleList(props){
         setArticles(updatedArticles)
     }
 
+    const modifyArticle = (index, article) => {
+        const modifiedArticle = prompt("Modifica il valore inserito", article)
+        const updatedArticles = [...articles]
+        updatedArticles[index] = modifiedArticle
+        setArticles(updatedArticles)
+    }
+
     return(
         <>
         <ul>
@@ -14,7 +21,7 @@ export default function ArticleList(props){
                 <li key={index}>
                     <span>{article}</span>
                     <button className="btn btnDelete" type="button" onClick={() => removeArticle(index)}></button>
-                    <button className="btn btnModify" type="button"></button>
+                    <button className="btn btnModify" type="button" onClick={() => modifyArticle(index, article)}></button>
                 </li>
             ))}
         </ul>
