@@ -1,0 +1,13 @@
+.btn{
+    background-size: cover;
+    height: 2rem;
+    width: 2rem;
+}
+
+.btnDelete{
+    background-image: url(./img/delete.png);
+}
+
+.btnModify{
+    background-image: url(./img/modify.png);
+}

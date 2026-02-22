@@ -12,7 +12,7 @@ export default function Main(){
     return(
         <main>
             <ArticleForm newArticle={newArticle} setNewArticle={setNewArticle} articles={articles} setArticles={setArticles}/>
-            <ArticleList articles = {articles}/>
+            <ArticleList articles={articles} setArticles={setArticles} />
         </main>
     )
 }
