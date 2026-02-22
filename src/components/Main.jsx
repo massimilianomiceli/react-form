@@ -4,18 +4,14 @@ import { useState } from "react"
 
 export default function Main(){
 
-    const [newArticle, setNewArticle] = useState("");
+    const defaultArticleValues = ["Ultime news", "Eletto ultimo presidente", "Riaperte le scuole", "Nuovo concorso"]
 
-    const articles = [
-        {id: 1, title: "Ultime news"},
-        {id: 2, title: "Eletto ultimo presidente"},
-        {id: 3, title: "Riaperte le scuole"},
-        {id: 4, title: "Nuovo concorso"},
-    ]
+    const [articles, setArticles] = useState(defaultArticleValues)
+    const [newArticle, setNewArticle] = useState("");
 
     return(
         <main>
-            <ArticleForm newArticle={newArticle} setNewArticle={setNewArticle}/>
+            <ArticleForm newArticle={newArticle} setNewArticle={setNewArticle} articles={articles} setArticles={setArticles}/>
             <ArticleList articles = {articles}/>
         </main>
     )

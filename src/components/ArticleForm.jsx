@@ -2,11 +2,11 @@
 
 export default function ArticleForm(props){
 
-    const {newArticle, setNewArticle} = props
+    const {newArticle, setNewArticle, articles, setArticles} = props
 
     const handleSubmit = (event) => {
         event.preventDefault()
-        alert("Form inviato con successo!")
+        setArticles([...articles, newArticle])
     }
 
     return(
