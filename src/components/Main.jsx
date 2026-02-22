@@ -1,6 +1,10 @@
 import ArticleList from "./ArticleList"
+import ArticleForm from "./ArticleForm"
+import { useState } from "react"
 
 export default function Main(){
+
+    const [newArticle, setNewArticle] = useState("");
 
     const articles = [
         {id: 1, title: "Ultime news"},
@@ -11,6 +15,7 @@ export default function Main(){
 
     return(
         <main>
+            <ArticleForm newArticle={newArticle} setNewArticle={setNewArticle}/>
             <ArticleList articles = {articles}/>
         </main>
     )
